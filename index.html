@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IronForge Gym</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: "Poppins", sans-serif;
+      }
+      h1,
+      h2,
+      h3 {
+        font-weight: 700;
+        letter-spacing: 0.5px;
+      }
+
+      p {
+        font-weight: 400;
+      }
+    </style>
+  </head>
+
+  <body class="bg-black text-white">
+    <!-- NAVBAR -->
+    <header
+      class="fixed w-full bg-black/80 backdrop-blur-md z-50 border-b border-gray-800"
+    >
+      <div class="max-w-7xl mx-auto flex justify-between items-center p-4">
+        <h1 class="text-2xl font-bold text-red-500">IronForge</h1>
+
+        <nav class="hidden md:flex space-x-6 text-gray-300">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#stats">Stats</a>
+          <a href="#services">Services</a>
+          <a href="#schedule">Schedule</a>
+          <a href="#trainers">Trainers</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <button class="md:hidden" onclick="toggleMenu()">☰</button>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section
+      id="home"
+      class="h-screen flex items-center justify-center bg-cover bg-center"
+      style="
+        background-image: url(&quot;https://images.unsplash.com/photo-1517836357463-d25dfeac3438&quot;);
+      "
+    >
+      <div class="bg-black/70 p-10 text-center rounded-xl">
+        <h2 class="text-5xl font-bold">Transform Your Body Today</h2>
+        <p class="text-gray-300 mt-3">
+          Elite training • Modern equipment • Real results
+        </p>
+        <a
+          href="#pricing"
+          class="mt-6 inline-block bg-red-600 px-6 py-3 rounded-lg"
+          >Join Now</a
+        >
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section id="stats" class="py-20 bg-gray-900 text-center">
+      <div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-8">
+        <div>
+          <h2 class="text-4xl font-bold text-red-500">10K+</h2>
+          <p class="text-gray-400">Happy Members</p>
+        </div>
+
+        <div>
+          <h2 class="text-4xl font-bold text-red-500">50+</h2>
+          <p class="text-gray-400">Expert Trainers</p>
+        </div>
+
+        <div>
+          <h2 class="text-4xl font-bold text-red-500">15</h2>
+          <p class="text-gray-400">Years Experience</p>
+        </div>
+
+        <div>
+          <h2 class="text-4xl font-bold text-red-500">100+</h2>
+          <p class="text-gray-400">Fitness Programs</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section
+      id="about"
+      class="max-w-7xl mx-auto py-20 px-6 grid md:grid-cols-2 gap-10 items-center"
+    >
+      <img
+        class="rounded-xl"
+        src="https://images.unsplash.com/photo-1554284126-aa88f22d8b74"
+      />
+      <div>
+        <h2 class="text-3xl font-bold text-red-500">Why Choose Us</h2>
+        <p class="text-gray-400 mt-4">
+          We provide world-class fitness training with modern machines,
+          certified trainers, personalized diet plans, and a motivating
+          environment.
+        </p>
+
+        <ul class="mt-4 space-y-2 text-gray-300">
+          <li>✔ Certified Professional Trainers</li>
+          <li>✔ Advanced Workout Equipment</li>
+          <li>✔ Diet & Nutrition Plans</li>
+          <li>✔ 24/7 Gym Access</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="py-20 bg-black text-center">
+      <h2 class="text-4xl font-bold text-red-500">Our Services</h2>
+
+      <div class="grid md:grid-cols-3 gap-6 mt-10 max-w-7xl mx-auto px-6">
+        <div class="bg-gray-900 p-6 rounded-xl">
+          <h3 class="font-bold text-xl">Strength Training</h3>
+          <p class="text-gray-400">Build muscle effectively.</p>
+        </div>
+
+        <div class="bg-gray-900 p-6 rounded-xl">
+          <h3 class="font-bold text-xl">Fat Loss Program</h3>
+          <p class="text-gray-400">Burn calories faster.</p>
+        </div>
+
+        <div class="bg-gray-900 p-6 rounded-xl">
+          <h3 class="font-bold text-xl">Personal Coaching</h3>
+          <p class="text-gray-400">1-on-1 expert guidance.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCHEDULE -->
+    <section id="schedule" class="py-20 bg-gray-900 text-center">
+      <h2 class="text-4xl font-bold text-red-500">Weekly Schedule</h2>
+
+      <div
+        class="max-w-4xl mx-auto mt-10 grid md:grid-cols-2 gap-6 text-left px-6"
+      >
+        <div class="bg-black p-4 rounded-xl">
+          <h3 class="font-bold">Monday - Chest & Triceps</h3>
+        </div>
+
+        <div class="bg-black p-4 rounded-xl">
+          <h3 class="font-bold">Tuesday - Back & Biceps</h3>
+        </div>
+
+        <div class="bg-black p-4 rounded-xl">
+          <h3 class="font-bold">Wednesday - Legs</h3>
+        </div>
+
+        <div class="bg-black p-4 rounded-xl">
+          <h3 class="font-bold">Thursday - Shoulders</h3>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRAINERS -->
+    <section id="trainers" class="py-20 text-center">
+      <h2 class="text-4xl font-bold text-red-500">Expert Trainers</h2>
+
+      <div class="grid md:grid-cols-3 gap-6 mt-10 max-w-7xl mx-auto px-6">
+        <div class="bg-gray-900 p-4 rounded-xl">
+          <img
+            class="rounded-xl"
+            src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b"
+          />
+          <h3 class="mt-3 font-bold">John Carter</h3>
+        </div>
+
+        <div class="bg-gray-900 p-4 rounded-xl">
+          <img
+            class="rounded-xl"
+            src="https://images.unsplash.com/photo-1594381898411-846e7d193883"
+          />
+          <h3 class="mt-3 font-bold">Sarah Lee</h3>
+        </div>
+
+        <div class="bg-gray-900 p-4 rounded-xl">
+          <img
+            class="rounded-xl"
+            src="https://images.unsplash.com/photo-1584467735871-9d4c8f3b3a7d"
+          />
+          <h3 class="mt-3 font-bold">Mike Tyson Jr.</h3>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section id="pricing" class="py-20 bg-gray-900 text-center">
+      <h2 class="text-4xl font-bold text-red-500">Pricing Plans</h2>
+
+      <div class="grid md:grid-cols-3 gap-6 mt-10 max-w-7xl mx-auto px-6">
+        <div class="bg-black p-6 rounded-xl">Basic</div>
+        <div class="bg-black p-6 rounded-xl border border-red-500">
+          Standard
+        </div>
+        <div class="bg-black p-6 rounded-xl">Premium</div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="py-20 max-w-4xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-red-500 text-center">FAQ</h2>
+
+      <div class="mt-10 space-y-4">
+        <div class="bg-gray-900 p-4 rounded-xl">
+          <h3 class="font-bold">Is diet plan included?</h3>
+          <p class="text-gray-400">Yes, all premium members get diet plans.</p>
+        </div>
+
+        <div class="bg-gray-900 p-4 rounded-xl">
+          <h3 class="font-bold">Do you offer personal training?</h3>
+          <p class="text-gray-400">Yes, we have certified trainers.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="py-20 bg-black text-center">
+      <h2 class="text-4xl font-bold text-red-500">Gallery</h2>
+
+      <div class="grid md:grid-cols-3 gap-4 mt-10 max-w-7xl mx-auto px-6">
+        <img
+          class="rounded-xl"
+          src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48"
+        />
+        <img
+          class="rounded-xl"
+          src="https://images.unsplash.com/photo-1517963879433-6ad2b056d712"
+        />
+        <img
+          class="rounded-xl"
+          src="https://images.unsplash.com/photo-1558611848-73f7eb4001a1"
+        />
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="py-20 bg-gray-900 text-center">
+      <h2 class="text-4xl font-bold text-red-500">Contact</h2>
+
+      <form class="max-w-xl mx-auto mt-8 space-y-4 px-6">
+        <input class="w-full p-3 bg-black rounded" placeholder="Name" />
+        <input class="w-full p-3 bg-black rounded" placeholder="Email" />
+        <textarea
+          class="w-full p-3 bg-black rounded"
+          placeholder="Message"
+        ></textarea>
+        <button class="bg-red-600 px-6 py-3 rounded-lg">Send</button>
+      </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-6 text-center border-t border-gray-800">
+      <p class="text-gray-500">© 2026 IronForge Gym. All Rights Reserved</p>
+    </footer>
+
+    <script>
+      function toggleMenu() {
+        document.getElementById("mobileMenu").classList.toggle("hidden");
+      }
+    </script>
+  </body>
+</html>
